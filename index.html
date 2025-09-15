@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>CornHub</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.2.1/dist/css/bootstrap.min.css" integrerity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-md navbar-dark site-nav">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <span class="logo-text">Corn</span>
+            <span class="logo-badge">HUB</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-navigation"
+                aria-controls="main-navigation" aria-expanded="false" aira-label="Toggle Navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="main-navigation">
+            <ul class="navbar-nav ml-auto align-items-md-center">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Collections</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <header class="page-header header container-fluid">
+        <div class="overlay"></div>
+
+        <div class="description">
+            <h1>Welcome to CornHUB</h1>
+            <p>The best place to find corn-related content.</p>
+        </div>
+    </header>
+
+    <section class="container py-4">
+        <div class="row mb-3 align-items-center">
+            <div class="col-md-6 mb-2 mb-md-0">
+                <div class="input-group">
+                    <input id="searchInput" type="search" class="form-control" placeholer="Search titles, e.g. 'Juicy'">
+                    <div class="input-group-append">
+                        <button id="searchBtn" class="btn btn-outline-light" type="button">Search</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 text-md-right">
+                <div id="filters" class="btn-group btn-group-toggle" data-toggle="buttons" role="group" aria-label="Filters">
+                    <label class="btn btn-filter active" data-filter="all">
+                        <input type="checkbox" autocomplete="off" checked> All
+                    </label>
+                    <label class="btn btn-filter" data-filter="hardcore">
+                        <input type="checkbox" autocomplete="off"> Hardcore Corn
+                    </label>
+                    <label class="btn btn-filter" data-filter="white">
+                        <input type="checkbox" autocomplete="off"> White Corn
+                    </label>
+                    <label class="btn btn-filter" data-filter="black">
+                        <input type="checkbox" autocomplete="off"> Big Black Corn
+                    </label>
+                    <label class="btn btn-filter" data-filter="sweet">
+                        <input type="checkbox" autocomplete="off"> Sweet & Sticky
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div id="gallery" class="row">
+            <div class="col-sm-6 col-md-4 mb-4 gallery-item" data-category="hardcore" data-title="Hardcore Kernel">
+                <div class="card gallery-card">
+                    <figure class="card-img-top mb-0 img-figure">
+                        <img src="assets/hardcore1.jpg" alt="Hardcore Kernel" loading="lazy" class="img-fluid">
+                    </figure>
+                    <div class="card-body">
+                        <h5 class="card-title">Hardcore Kernel</h5>
+                        <p class="card-text text-muted small">Not for the faint of taste.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4 mb-4 gallery-item" data-category="white" data-title="Ivory Explosion">
+                <div class="card gallery-card">
+                    <figure class="card-img-top mb-0 img-figure">
+                        <img src="assets/white1.jpg" alt="Ivory Explosion" loading="lazy" class="img-fluid">
+                    </figure>
+                    <div class="card-body">
+                        <h5 class="card-title">Ivory Explosions</h5>
+                        <p class="card-text text-muted small">Soft, delicate - a classic.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4 mb-4 gallery-item" data-category="sweet" data-title="Sticky Sweetcorn">
+                <div class="card gallery-card">
+                    <figure class="card-img-top mb-0 img-figure">
+                        <img src="assets/sweet1.jpg" alt="Sticky Sweetcorn" loading="lazy" class="img-fluid">
+                    </figure>
+                    <div class="card-body">
+                        <h5 class="card-title">Sticky Sweetcorn</h5>
+                        <p class="card-text text-muted small">Gooey and satisfying.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4 mb-4 gallery-item" data-category="hardcore" data-title="Cornzilla">
+                <div class="card gallery-card">
+                    <figure class="card-img-top mb-0 img-figure">
+                        <img src="assets/hardcore2.jpg" alt="Cornzilla" loading="lazy" class="img-fluid">
+                    </figure>
+                    <div class="card-body">
+                        <h5 class="card-title">Cornzilla</h5>
+                        <p class="card-text text-muted small">Towering taste.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4 mb-4 gallery-item" data-category="white" data-title="Creamy Contour">
+                <div class="card gallery-card">
+                    <figure class="card-img-top mb-0 img-figure">
+                        <img src="assets/white2.jpg" alt="Creamy Contour" loading="lazy" class="img-fluid">
+                    </figure>
+                    <div class="card-body">
+                        <h5 class="card-title">Creamy Contour</h5>
+                        <p class="card-text text-muted small">Silky smooth.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4 mb-4 gallery-item" data-category="hardcore" data-title="Hairy Corn">
+                <div class="card gallery-card">
+                    <figure class="card-img-top mb-0 img-figure">
+                        <img src="assets/hardcore3.jpg" alt="Hairy Corn" loading="lazy" class="img-fluid">
+                    </figure>
+                    <div class="card-body">
+                        <h5 class="card-title">Hairy Corn</h5>
+                        <p class="card-text text-muted small">Bring your own comb.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4 mb-4 gallery-item" data-category="black" data-title="BBC">
+                <div class="card gallery-card">
+                    <figure class="card-img-top mb-0 img-figure">
+                        <img src="assets/black1.jpg" alt="BBC" loading="lazy" class="img-fluid">
+                    </figure>
+                    <div class="card-body">
+                        <h5 class="card-title">BBC</h5>
+                        <p class="card-text text-muted small">The mandingo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-4 small text-muted">
+        © CornHUB — all corn, all the time.
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.6/dist/umd/popper.min.js" integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.2.1/dist/js/bootstrap.min.js" integrity="sha384-B0UglyR+jN6CkvvICOB2joaf5I4l3gm9GU6Hc1og6Ls7i6U/mkkaduKaBhlAXv9k" crossorigin="anonymous"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>
